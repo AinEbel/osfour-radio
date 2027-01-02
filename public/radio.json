@@ -251,6 +251,22 @@
       "dur": 1439
     }
   ],
+  "wassouf": [
+    {
+      "id": "UtlEPKhpLmc",
+      "dur": 900
+    }
+  ],
+  "specials": [
+    {
+      "from": "2027-01-02T17:15:00",
+      "to": "2027-01-02T17:23:26",
+      "order": [
+        "wassouf"
+      ],
+      "blockHours": 24
+    }
+  ],
   "daily": [
     {
       "from": "06:00",
